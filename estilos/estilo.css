@@ -1,0 +1,130 @@
+*{padding: 5px;
+margin: 5px;
+font-size: 35px;}
+body{
+    background-color: darkred;
+}
+.padre{
+    background-color: darkgray;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(7,1fr);
+    grid-template-areas:"c1 c1 c1"
+                        "c2 c3 c4"
+                        "c5 c5 c6"
+                        "c5 c5 c7"
+                        "c5 c5 c8"
+                        "c9 c10 c11"
+                        "c9 c12 c11";
+}
+.c1{
+    background-color: bisque;
+    grid-area: c1;
+}
+.c2{
+    background-color: cornsilk;
+    grid-area: c2;
+}
+.c3{
+    background-color: cornsilk;
+    grid-area: c3;
+}
+.c4{
+    background-color: cornsilk;
+    grid-area: c4;
+}
+.c5{
+    background-color: cornsilk;
+    grid-area: c5;
+    position: relative;
+}
+.c6{
+    background-color: cornsilk;
+    grid-area: c6;
+}
+.c7{
+    background-color: cornsilk;
+    grid-area: c7;
+}
+.c8{
+    background-color: cornsilk;
+    grid-area: c8;
+}
+.c9{
+    background-color: bisque;
+    grid-area: c9;
+}
+.c10{
+    background-color: bisque;
+    grid-area: c10;
+}
+.c11{
+    background-color: bisque;
+    grid-area: c11;
+}
+.c12{
+    background-color: bisque;
+    grid-area: c12;
+}
+
+.cara{
+    width: 40px;
+    height: 40px;
+    background-color: burlywood;
+    border-radius: 50%;
+    margin: auto;
+    position: relative;
+    margin-top: 20px;
+}
+.cuerpo{
+    width: 70px;
+    height: 70px;
+    background-color: burlywood;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 0px;
+}
+
+.or1, .or2{
+    width: 10px;
+    height: 10px;
+    background-color: burlywood;
+    border-radius: 50%;
+    position: absolute;
+    top: -15px;
+}
+
+.or1{
+    left: 30px;
+}
+
+.or2{
+    right: 30px;
+}
+
+.oj1, .oj2{
+    width: 4px;
+    height: 4px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+}
+
+.oj1{
+    left: 5px;
+}
+
+.oj2{
+    right: 5px;
+}
+
+.boca{
+    width: 13px;
+    height: 3px;
+    background: pink;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 2px;
+    left: 8px;
+}
